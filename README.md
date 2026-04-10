@@ -154,6 +154,9 @@ Task3_ImageAnnotation
 - mainwindow.ui
 - CMakeLists.txt
 
+open cv:-https://sourceforge.net/projects/opencvlibrary/
+make sure this file is present in the local disc:-C
+
 README.md
 
 ---
